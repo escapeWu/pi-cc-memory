@@ -1,3 +1,6 @@
+# relative project
+https://github.com/escapeWu/dsh-light-memory
+
 # pi-cc-memory
 
 Project- and user-scoped, file-based memory for the [Pi](https://pi.dev) coding
